@@ -6,7 +6,7 @@ A modern, feature-rich note-taking application built with React 19 that helps yo
 
 ## 🚀 Live Demo
 
-[View Live Application](#) <!-- Add your deployment URL here -->
+[View Live Application](https://notes-app-eta-olive-94.vercel.app/) <!-- Add your deployment URL here -->
 
 ## 📸 Screenshots
 
